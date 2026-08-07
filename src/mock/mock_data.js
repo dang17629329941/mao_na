@@ -117,6 +117,13 @@ export const mockData = {
           "url": "https://myssl.com/obs.yixinzhongyi.com",
           "description": "",
           "icon": ""
+        },
+        {
+          "id": "site-1786090174308",
+          "name": "网易音乐人",
+          "url": "https://music.163.com/musician/artist/home",
+          "description": "",
+          "icon": "https://www.faviconextractor.com/favicon/music.163.com"
         }
       ]
     },
