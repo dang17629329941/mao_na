@@ -195,13 +195,6 @@ export const mockData = {
           "url": "https://new.sharedchat.cc/list/",
           "description": "",
           "icon": "https://www.faviconextractor.com/favicon/new.sharedchat.cc"
-        },
-        {
-          "id": "site-1783607165615",
-          "name": "7倍算力",
-          "url": "https://7x.hk/",
-          "description": "",
-          "icon": "https://www.faviconextractor.com/favicon/7x.hk"
         }
       ]
     },
