@@ -124,6 +124,13 @@ export const mockData = {
           "url": "https://music.163.com/musician/artist/home",
           "description": "",
           "icon": "https://www.faviconextractor.com/favicon/music.163.com"
+        },
+        {
+          "id": "site-1788224700274",
+          "name": "包子PT",
+          "url": "https://p.t-baozi.cc/index.php",
+          "description": "",
+          "icon": "https://www.faviconextractor.com/favicon/p.t-baozi.cc"
         }
       ]
     },
