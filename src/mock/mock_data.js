@@ -183,13 +183,6 @@ export const mockData = {
           "icon": ""
         },
         {
-          "id": "site-1768674424836",
-          "name": "ouu",
-          "url": "https://api.ouu.ch/oauth/linuxdo?code=fZ5gpLa2KExEMjBoDeVprryZrwUKlFiB&state=dApwAOqtZRic",
-          "description": "",
-          "icon": ""
-        },
-        {
           "id": "site-1772242618002",
           "name": "anyrouter公益站",
           "url": "https://anyrouter.top/",
