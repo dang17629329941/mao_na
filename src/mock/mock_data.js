@@ -195,6 +195,13 @@ export const mockData = {
           "url": "https://new.sharedchat.cc/list/",
           "description": "",
           "icon": "https://www.faviconextractor.com/favicon/new.sharedchat.cc"
+        },
+        {
+          "id": "site-1788768859204",
+          "name": "艺",
+          "url": "https://ultrarouter.org/",
+          "description": "",
+          "icon": ""
         }
       ]
     },
