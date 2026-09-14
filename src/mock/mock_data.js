@@ -453,6 +453,13 @@ export const mockData = {
           "url": "https://tinypng.com",
           "description": "图片压缩工具",
           "icon": "/sitelogo/tinypng.com.ico"
+        },
+        {
+          "id": "site-1789357768512",
+          "name": "在线JSON",
+          "url": "https://www.json.cn",
+          "description": "",
+          "icon": "https://www.faviconextractor.com/favicon/www.json.cn"
         }
       ]
     },
