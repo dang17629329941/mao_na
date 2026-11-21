@@ -178,7 +178,7 @@ export const mockData = {
         {
           "id": "site-1768425990556",
           "name": "wong公益站",
-          "url": "https://wzw.pp.ua",
+          "url": "https://wzw.de5.net/",
           "description": "",
           "icon": ""
         },
