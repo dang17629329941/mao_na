@@ -202,6 +202,13 @@ export const mockData = {
           "url": "https://ultrarouter.org/",
           "description": "",
           "icon": ""
+        },
+        {
+          "id": "site-1796306105545",
+          "name": "千刀站",
+          "url": "https://api666.zzzcoding.org/",
+          "description": "",
+          "icon": ""
         }
       ]
     },
