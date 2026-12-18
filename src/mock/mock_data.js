@@ -209,6 +209,13 @@ export const mockData = {
           "url": "https://api666.zzzcoding.org/",
           "description": "",
           "icon": ""
+        },
+        {
+          "id": "site-1797584297224",
+          "name": "大肥鱼",
+          "url": "https://apikey.casa/dashboard",
+          "description": "",
+          "icon": "https://www.faviconextractor.com/favicon/apikey.casa"
         }
       ]
     },
