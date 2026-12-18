@@ -216,6 +216,13 @@ export const mockData = {
           "url": "https://apikey.casa/dashboard",
           "description": "",
           "icon": "https://www.faviconextractor.com/favicon/apikey.casa"
+        },
+        {
+          "id": "site-1797586965881",
+          "name": "星驰",
+          "url": "https://xingchiapi.com/dashboard",
+          "description": "",
+          "icon": "https://www.faviconextractor.com/favicon/xingchiapi.com"
         }
       ]
     },
